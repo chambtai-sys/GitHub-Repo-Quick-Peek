@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Quick Peek options</title>
+<style>body{max-width:560px;margin:40px auto;padding:0 20px;background:#0d1117;color:#e6edf3;font:15px/1.6 -apple-system,"Segoe UI",sans-serif}h1{font-size:22px}label{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid #21262d}input[type=number],input[type=password]{background:#161b22;color:#e6edf3;border:1px solid #30363d;border-radius:6px;padding:6px 8px}input[type=password]{width:300px}.note{color:#8b949e;font-size:13px}a{color:#58a6ff}#saved{color:#3fb950;min-height:1.4em}</style></head>
+<body>
+<h1>⚡ GitHub Repo Quick Peek — options</h1>
+<label>Enabled <input type="checkbox" id="enabled"></label>
+<label>Show CI status <input type="checkbox" id="showCi"></label>
+<label>Hover delay (ms) <input type="number" id="delayMs" min="0" max="3000" step="50"></label>
+<label>GitHub token (optional) <input type="password" id="token" placeholder="ghp_… / github_pat_…"></label>
+<p class="note">Without a token, GitHub allows 60 API requests/hour per IP (results are cached 5 minutes, so that's plenty for casual hovering). A fine-grained token with <b>no permissions</b> (public read only) raises it to 5,000/hour. The token is stored only in your browser's synced extension storage and sent only to <code>api.github.com</code>. Create one at <a href="https://github.com/settings/tokens" target="_blank" rel="noreferrer">github.com/settings/tokens</a>.</p>
+<p class="note">No tracking, no analytics, no third-party servers. See PRIVACY.md in the repo.</p>
+<div id="saved"></div>
+<script src="src/settings.js"></script>
+</body></html>

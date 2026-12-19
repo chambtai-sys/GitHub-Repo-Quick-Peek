@@ -1,0 +1,12 @@
+.qp-tooltip{position:fixed;z-index:2147483647;max-width:340px;min-width:220px;padding:12px 14px;border-radius:10px;background:#0d1117;color:#e6edf3;border:1px solid #30363d;box-shadow:0 8px 28px rgba(0,0,0,.45);font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;pointer-events:none}
+.qp-title{font-weight:700;font-size:14px;color:#58a6ff;word-break:break-all}
+.qp-desc{margin-top:4px;color:#c9d1d9;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.qp-muted{margin-top:4px;color:#8b949e}
+.qp-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px;color:#e6edf3}
+.qp-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#f1e05a;margin-right:5px}
+.qp-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.qp-badge{padding:1px 8px;border-radius:999px;border:1px solid #30363d;color:#8b949e;font-size:11px}
+.qp-badge-warn{color:#d29922;border-color:#9e6a03}
+.qp-ci-success{color:#3fb950;border-color:#238636}
+.qp-ci-failure{color:#f85149;border-color:#da3633}
+.qp-ci-running{color:#d29922;border-color:#9e6a03}
