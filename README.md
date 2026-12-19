@@ -29,9 +29,17 @@ READMEs full of links without opening twenty tabs.
 - Dark GitHub-native styling, `Esc`/scroll to dismiss, respects GitHub SPA navigation
 - **No tracking.** Only talks to `api.github.com`. See [PRIVACY.md](PRIVACY.md)
 
-> 📸 Screenshots: real captures of the tooltip on github.com will land in
-> `docs/screenshots/` once v0.1.0 is loaded in Chrome — placeholder for now,
-> no mockups passed off as real.
+## Screenshots
+
+![Hover tooltip](docs/screenshots/tooltip.png)
+*Hover tooltip — peek a repository without opening it.*
+
+![Popup](docs/screenshots/popup.png)
+*Popup — quick toggles from the toolbar icon.*
+
+![Options](docs/screenshots/options.png)
+*Options — settings and the optional GitHub token.*
+
 
 ## Install (unpacked, 30 seconds)
 
